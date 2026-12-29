@@ -1,6 +1,5 @@
 .download-control { display: grid; gap: 9px; width: min(100%, 520px); font-family: 'Space Mono', monospace; }
 .download-control__topline { display: flex; align-items: center; justify-content: space-between; gap: 12px; color: #a1fea0; font-size: 10px; font-weight: 700; letter-spacing: .14em; }
-.download-control__detected { color: rgba(255, 255, 255, .5); font-size: 8px; letter-spacing: .1em; }
 .download-control__row { display: flex; align-items: stretch; gap: 8px; }
 .download-control__slider { display: flex; min-width: 0; flex: 1; padding: 3px; border: 1px solid rgba(161, 254, 160, .34); border-radius: 999px; background: rgba(5, 7, 6, .8); }
 .download-control__option { display: inline-flex; min-width: 0; flex: 1; align-items: center; justify-content: center; gap: 4px; padding: 11px 10px; border: 0; border-radius: 999px; background: transparent; color: rgba(255, 255, 255, .62); cursor: pointer; font: inherit; font-size: 10px; font-weight: 700; letter-spacing: .08em; transition: background .2s ease, color .2s ease, transform .2s ease; }

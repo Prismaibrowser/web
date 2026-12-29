@@ -34,11 +34,9 @@ function detectPackage() {
 
 export default function DownloadButton({ compact = false, className = '' }) {
   const [selectedId, setSelectedId] = useState('deb');
-  const [isDetected, setIsDetected] = useState(false);
 
   useEffect(() => {
     setSelectedId(detectPackage());
-    setIsDetected(true);
   }, []);
 
   const selectedPackage = packages.find((item) => item.id === selectedId) ?? packages[1];
@@ -47,7 +45,6 @@ export default function DownloadButton({ compact = false, className = '' }) {
     <div className={`download-control ${compact ? 'download-control--compact' : ''} ${className}`}>
       <div className="download-control__topline">
         <span className="download-control__eyebrow">GET PRISMSPACE</span>
-        {isDetected && <span className="download-control__detected">AUTO SELECTED</span>}
       </div>
       <div className="download-control__row">
         <div className="download-control__slider" role="group" aria-label="Choose a download package">
