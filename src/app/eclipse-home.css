@@ -26,6 +26,7 @@
 }
 
 .eclipse-nav > * { pointer-events: auto; }
+.eclipse-nav-download { position: absolute; top: 11px; right: 18px; }
 
 .eclipse-hero {
   position: relative;
@@ -130,6 +131,7 @@
 .eclipse-display em { display: block; margin: 10px 0 8px; font-size: .48em; font-style: normal; font-weight: 400; letter-spacing: -.03em; line-height: .8; }
 .eclipse-hero-copy { max-width: 460px; margin: 30px auto 26px; font-family: var(--font-atlas); font-size: 14px; line-height: 1.55; }
 .eclipse-actions { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.eclipse-actions > .download-control { flex-basis: 100%; margin: 0 auto 6px; }
 .eclipse-button { display: inline-flex; align-items: center; justify-content: center; gap: 13px; min-height: 52px; padding: 12px 26px; border: 1px solid var(--ink-black); border-radius: 25px; font-family: var(--font-barlow-condensed); font-size: 15px; font-weight: 700; letter-spacing: .1em; text-decoration: none; text-transform: uppercase; transition: transform .3s cubic-bezier(.16,1,.3,1), background-color .3s ease, color .3s ease, box-shadow .3s ease; }
 .eclipse-button:hover { transform: translateY(-4px); box-shadow: 0 0 0 3px rgba(161, 254, 160, .2), 0 0 24px var(--voltage-glow); }
 .eclipse-button:active { transform: translateY(-1px) scale(.97); }
@@ -220,6 +222,7 @@
 @keyframes vehicle-float { 0%, 100% { transform: translate(-50%, 0) rotate(-1deg); } 50% { transform: translate(-50%, -8px) rotate(1deg); } }
 
 @media (max-width: 760px) {
+  .eclipse-nav-download { top: 76px; right: 50%; transform: translateX(50%); }
   .eclipse-hero { min-height: 760px; padding-inline: 18px; }.eclipse-display { font-size: clamp(60px, 17vw, 112px); }.eclipse-hero-copy { font-size: 12px; }.hero-caption { font-size: 8px; }.hero-caption span:nth-child(2) { display: none; }.hero-cloud { width: 70vw; height: 24vw; }.hero-vehicle { transform: translateX(-50%) scale(.8); transform-origin: bottom center; }
   .eclipse-intro, .eclipse-workflow, .eclipse-cta { padding: 76px 20px; }.eclipse-intro-grid, .network-heading-row { grid-template-columns: 1fr; gap: 34px; }.eclipse-heading { font-size: clamp(58px, 17vw, 100px); }.workflow-grid, .agent-grid { grid-template-columns: 1fr; }.workflow-card { min-height: 230px; }.workflow-card h3 { margin-top: 50px; }.eclipse-network { padding: 76px 20px; }.agent-grid { margin-top: 44px; row-gap: 12px; }.agent-card { min-height: 150px; }.agent-models { right: -1px; left: -1px; }.eclipse-display-cta { font-size: clamp(58px, 15vw, 100px); }
 }

@@ -165,15 +165,17 @@ export default function ContributePage() {
             display: 'flex',
             alignItems: 'center',
             gap: '8px',
-            transition: 'all 0.2s ease'
+            transition: 'background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease'
           }}
           onMouseEnter={(e) => {
-            e.target.style.background = 'rgba(161, 254, 160, 0.1)';
-            e.target.style.transform = 'translateX(-4px)';
+            e.currentTarget.style.backgroundColor = 'rgba(161, 254, 160, 0.1)';
+            e.currentTarget.style.transform = 'translateX(-4px)';
+            e.currentTarget.style.boxShadow = '0 0 0 3px rgba(161, 254, 160, 0.18)';
           }}
           onMouseLeave={(e) => {
-            e.target.style.background = '#000000';
-            e.target.style.transform = 'translateX(0)';
+            e.currentTarget.style.backgroundColor = '#000000';
+            e.currentTarget.style.transform = 'translateX(0)';
+            e.currentTarget.style.boxShadow = 'none';
           }}
         >
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">

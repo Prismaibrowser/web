@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 export const metadata = {
   title: 'Documentation',
-  description: 'The PrismSpace technical handbook: setup, architecture, tools, and privacy boundaries.',
+    description: 'The PrismSpace desktop app handbook: installation, architecture, tools, and privacy boundaries.',
   alternates: { canonical: '/docs' },
 };
 
@@ -45,7 +45,7 @@ export default function DocsHome() {
           <span className="editorial-badge">PRISMSPACE / HANDBOOK</span>
           <h1>build with<br /><span className="cutout-box">clear intent.</span></h1>
           <p className="lead">
-            A practical guide to the AI-powered developer environment: install it, understand its layers, and make the tools work for your flow.
+            A practical guide to the PrismSpace desktop app: install it, understand its layers, and make the tools work for your flow.
           </p>
           <div className="docs-hero-actions">
             <Link href="/docs/getting-started/quick-start" className="docs-primary-action">Read the quick start <span>→</span></Link>
@@ -65,7 +65,7 @@ export default function DocsHome() {
 
       <section className="docs-section-intro">
         <div><span className="tech-label">THE SHORT VERSION</span><h2>Everything you need.<br />Nothing hidden.</h2></div>
-        <p>PrismSpace brings developer utilities, multi-agent workflows, and ML-assisted routing into one browser-based operating environment. The docs are organized around how you actually use it.</p>
+        <p>PrismSpace brings developer utilities, multi-agent workflows, and ML-assisted routing into one desktop operating environment. The docs are organized around how you actually use it.</p>
       </section>
 
       <section className="docs-route-grid" aria-label="Documentation paths">

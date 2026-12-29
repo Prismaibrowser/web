@@ -7,10 +7,10 @@ import PrismLoader from "@/components/PrismLoader";
 export const metadata = {
   metadataBase: new URL('https://prismbrowser.tech'),
   title: {
-    default: "PrismSpace | The AI browser home for builders",
+    default: "PrismSpace | Desktop AI workspace for builders",
     template: "%s | PrismSpace"
   },
-  description: "PrismSpace is an AI browser home for people who build, research, and ship with multiple models in one focused workspace.",
+    description: "PrismSpace is a desktop AI workspace for people who build, research, and ship with multiple models.",
   authors: [{ name: "PrismSpace team" }],
   creator: "PrismSpace",
   publisher: "PrismSpace",
@@ -32,21 +32,21 @@ export const metadata = {
     locale: "en_US",
     url: "https://prismbrowser.tech",
     siteName: "PrismSpace",
-    title: "PrismSpace | The AI browser home for builders",
-    description: "An AI browser home for people who build, research, and ship with multiple models in one focused workspace.",
+        title: "PrismSpace | Desktop AI workspace for builders",
+        description: "A desktop AI workspace for people who build, research, and ship with multiple models.",
     images: [
       {
         url: "/prism-preview.png",
         width: 1200,
         height: 630,
-        alt: "PrismSpace AI browser workspace",
+        alt: "PrismSpace desktop AI workspace",
         type: "image/png",
       },
       {
         url: "/prism-preview.webp",
         width: 1200,
         height: 630,
-        alt: "PrismSpace AI browser workspace",
+        alt: "PrismSpace desktop AI workspace",
         type: "image/webp",
       },
     ],
@@ -57,8 +57,8 @@ export const metadata = {
     card: "summary_large_image",
     site: "@prismaibrowser",
     creator: "@prismaibrowser",
-    title: "PrismSpace | The AI browser home for builders",
-    description: "An AI browser home for people who build, research, and ship with multiple models in one focused workspace.",
+        title: "PrismSpace | Desktop AI workspace for builders",
+        description: "A desktop AI workspace for people who build, research, and ship with multiple models.",
     images: ["/prism-preview.png"],
   },
   
@@ -128,7 +128,7 @@ export default function RootLayout({ children }) {
                 "@id": "https://prismbrowser.tech/#website",
                 "name": "PrismSpace",
                 "url": "https://prismbrowser.tech",
-                "description": "An AI browser home for people who build, research, and ship with multiple models.",
+                "description": "A desktop AI workspace for people who build, research, and ship with multiple models.",
                 "publisher": { "@id": "https://prismbrowser.tech/#organization" }
               }
             ]

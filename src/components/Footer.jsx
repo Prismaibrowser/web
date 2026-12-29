@@ -4,12 +4,13 @@ import Image from 'next/image';
 import { FaGithub, FaLinkedin, FaReddit, FaShieldAlt } from 'react-icons/fa';
 import { FaArrowRightLong, FaXTwitter } from 'react-icons/fa6';
 import './Footer.css';
+import DownloadButton from './DownloadButton';
 
 const socials = [
   { label: 'X', href: 'https://x.com/prismaibrowser', icon: FaXTwitter },
   { label: 'Reddit', href: 'https://www.reddit.com/user/Prism-Browser/', icon: FaReddit },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/prism-browser-702b08385/', icon: FaLinkedin },
-  { label: 'GitHub', href: 'https://github.com/Prismaibrowser', icon: FaGithub },
+  { label: 'GitHub', href: 'https://github.com/Prismaibrowser/prismspace-pc', icon: FaGithub },
 ];
 
 const footerGroups = [
@@ -18,13 +19,13 @@ const footerGroups = [
     links: [
       { label: 'About PrismSpace', href: '/about', description: 'What the project is and where it comes from' },
       { label: 'Privacy Policy', href: '/privacy', description: 'Your data protection matters', icon: FaShieldAlt },
-      { label: 'GitHub', href: 'https://github.com/Prismaibrowser', description: 'Open source repository', icon: FaGithub },
+      { label: 'GitHub', href: 'https://github.com/Prismaibrowser/prismspace-pc', description: 'Open source desktop app', icon: FaGithub },
     ],
   },
   {
     title: 'Solutions',
     links: [
-      { label: 'Report a Bug', href: 'https://github.com/Prismaibrowser/prismspace-web/issues', description: 'Help us improve the system', icon: FaGithub },
+      { label: 'Report a Bug', href: 'https://github.com/Prismaibrowser/prismspace-pc/issues', description: 'Help us improve the desktop app', icon: FaGithub },
     ],
   },
   {
@@ -32,7 +33,7 @@ const footerGroups = [
     links: [
       { label: 'Documentation', href: '/docs', description: 'Guides and API docs' },
       { label: 'Changelog', href: '/docs', description: 'Latest updates and releases' },
-      { label: 'GitHub README', href: 'https://github.com/Prismaibrowser', description: 'Open source info' },
+      { label: 'GitHub README', href: 'https://github.com/Prismaibrowser/prismspace-pc', description: 'Open source desktop app' },
     ],
   },
 ];
@@ -51,6 +52,14 @@ export default function Footer() {
         </div>
 
         <div className="floating-footer__rule" />
+
+        <div className="floating-footer__download">
+          <div>
+            <p className="floating-footer__label">Download the desktop app</p>
+            <p className="floating-footer__download-copy">One focused workspace for every model. Pick the package that fits your machine.</p>
+          </div>
+          <DownloadButton compact />
+        </div>
 
         <div className="floating-footer__body">
           <div className="floating-footer__contact">
@@ -84,7 +93,7 @@ export default function Footer() {
         <div className="floating-footer__bottom">
           <span>© 2026 PrismSpace.</span>
           <span>Apache 2.0 License.</span>
-          <span className="floating-footer__signal">BUILD WITH INTENT <i /></span>
+          <span className="floating-footer__signal">BUILD WITH INTENT</span>
         </div>
       </div>
     </footer>

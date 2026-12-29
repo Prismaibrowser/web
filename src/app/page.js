@@ -7,6 +7,7 @@ import CustomScrollbar from '@/components/CustomScrollbar';
 import { GradientButtonGroup } from '@/components/ui/gradient-button-group';
 import { SpeechBubble } from '@/components/ui/speech-bubble';
 import { CosmicButton } from '@/components/ui/cosmic-button';
+import DownloadButton from '@/components/DownloadButton';
 import './eclipse-home.css';
 
 const agents = [
@@ -27,13 +28,13 @@ function OpenRouterLogo(props) {
 }
 
 const workflow = [
-  ['01', 'Capture', 'The browser understands the task before it touches a tab.'],
+  ['01', 'Capture', 'The app understands the task before it touches a window.'],
   ['02', 'Route', 'ML routing assigns the right model to every piece of work.'],
   ['03', 'Ship', 'Agents return one clean result instead of four noisy answers.'],
 ];
 
 const faqItems = [
-  ['What is PrismSpace?', 'PrismSpace is an intelligent browser home that brings multiple AI models into one focused workspace.'],
+  ['What is PrismSpace?', 'PrismSpace is a desktop AI workspace that brings multiple AI models into one focused environment.'],
   ['How does model routing work?', 'Your task sets the route. PrismSpace can direct each request to the model best suited to reason, synthesize, generate, or see.'],
   ['Do I need to switch between tabs?', 'No. PrismSpace keeps the conversation in one surface, so you can move from question to answer without rebuilding context.'],
   ['Can I help build PrismSpace?', 'Yes. The project is open source, and the GitHub repository is the best place to explore the code or contribute.'],
@@ -57,6 +58,7 @@ export default function PrismHomepage() {
 
       <header className="eclipse-nav">
         <GradientButtonGroup />
+        <DownloadButton compact className="eclipse-nav-download" />
       </header>
 
       <main>
@@ -73,10 +75,11 @@ export default function PrismHomepage() {
               <span className="eclipse-cutout">in parallel.</span>
             </h1>
             <p className="eclipse-hero-copy">
-              PrismSpace is the intelligent browser home for people who build, research, and ship with more than one model.
+              PrismSpace is the desktop AI workspace for people who build, research, and ship with more than one model.
             </p>
             <div className="eclipse-actions" aria-label="PrismSpace actions">
-              <a className="eclipse-button eclipse-button-primary" href="https://github.com/NobinSijo7T/prismspace-web" target="_blank" rel="noreferrer">
+              <DownloadButton />
+              <a className="eclipse-button eclipse-button-primary" href="https://github.com/Prismaibrowser/prismspace-pc" target="_blank" rel="noreferrer">
                 <span className="github-button-icons" aria-hidden="true">
                   <svg className="github-mark" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23.96-.27 1.98-.4 3-.4s2.04.13 3 .4c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.6-2.81 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.69.82.58A12 12 0 0 0 24 12C24 5.37 18.63 0 12 0Z" />
@@ -89,6 +92,7 @@ export default function PrismHomepage() {
               </a>
               <CosmicButton
                 className="eclipse-cosmic-cta"
+                style={{ display: 'none' }}
                 href="https://prismbrowser.tech"
                 target="_blank"
                 rel="noreferrer"
@@ -119,7 +123,7 @@ export default function PrismHomepage() {
           <div className="eclipse-intro-grid">
             <h2 className="eclipse-heading">One surface.<br /><i>Every</i> mind.</h2>
             <div className="eclipse-intro-note">
-              <p>Stop switching tabs to ask the same question four different ways. PrismSpace turns the browser into a conductor: it knows which model to call, when to call it, and how to bring the answer back.</p>
+              <p>Stop switching apps to ask the same question four different ways. PrismSpace turns your desktop into a conductor: it knows which model to call, when to call it, and how to bring the answer back.</p>
               <a className="eclipse-text-link" href="#workflow">SEE THE SYSTEM <span>↗</span></a>
             </div>
           </div>
@@ -215,8 +219,8 @@ export default function PrismHomepage() {
               '@type': 'SoftwareApplication',
               name: 'PrismSpace',
               applicationCategory: 'BrowserApplication',
-              operatingSystem: 'Web',
-              description: 'An AI browser home for people who build, research, and ship with multiple models.',
+              operatingSystem: 'Windows, Linux',
+              description: 'A desktop AI workspace for people who build, research, and ship with multiple models.',
               url: 'https://prismbrowser.tech/',
               publisher: { '@id': 'https://prismbrowser.tech/#organization' },
             },

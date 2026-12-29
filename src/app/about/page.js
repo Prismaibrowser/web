@@ -1,9 +1,9 @@
 import Link from 'next/link';
 
 const facts = [
-  ['Product', 'PrismSpace is an open-source AI browser home that brings multiple model providers into one focused workspace.'],
+  ['Product', 'PrismSpace is an open-source desktop AI workspace that brings multiple model providers into one focused environment.'],
   ['Audience', 'It is designed for people who build, research, and ship work that benefits from more than one model.'],
-  ['Approach', 'PrismSpace emphasizes model routing, developer tools, browser-local data, and a single surface for multi-model workflows.'],
+  ['Approach', 'PrismSpace emphasizes model routing, developer tools, local data, and a single desktop surface for multi-model workflows.'],
   ['Source', 'The project source, issue tracker, and contribution history are available through the official GitHub repository.'],
 ];
 
@@ -17,9 +17,9 @@ export default function AboutPage() {
           </nav>
 
           <span className="editorial-badge">PRISMSPACE / ABOUT</span>
-          <h1>an AI browser home<br /><span className="cutout-box">with a clear boundary.</span></h1>
+          <h1>a desktop AI workspace<br /><span className="cutout-box">with a clear boundary.</span></h1>
           <p className="lead">
-            PrismSpace is an open-source workspace for using multiple AI models while building, researching, and shipping work in one browser surface.
+            PrismSpace is an open-source desktop workspace for using multiple AI models while building, researching, and shipping work in one focused surface.
           </p>
 
           <section className="docs-section-intro" aria-labelledby="what-is-prismspace">
@@ -54,7 +54,7 @@ export default function AboutPage() {
                 GitHub is the authoritative place for source code, issues, contribution history, and implementation details. For privacy questions, read the policy or contact the project directly.
               </p>
               <p>
-                <a href="https://github.com/NobinSijo7T/prismspace-web" target="_blank" rel="noopener noreferrer">Open the PrismSpace repository →</a>
+                <a href="https://github.com/Prismaibrowser/prismspace-pc" target="_blank" rel="noopener noreferrer">Open the PrismSpace repository →</a>
                 <br />
                 <a href="mailto:prismaibrowser@gmail.com">Email the project →</a>
               </p>

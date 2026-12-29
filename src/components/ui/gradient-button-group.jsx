@@ -408,7 +408,7 @@ export function GradientButtonGroup() {
             {/* GitHub Star button - sits in the recessed tray on the right */}
             <div className="relative z-[1] flex items-center px-4">
               <motion.a
-                href="https://github.com/NobinSijo7T/prismspace-web"
+                href="https://github.com/Prismaibrowser/prismspace-pc"
                 target="_blank"
                 rel="noopener noreferrer"
                 onHoverStart={() => setIsGithubHovered(true)}

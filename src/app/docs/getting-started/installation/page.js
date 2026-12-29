@@ -1,6 +1,6 @@
 import Link from 'next/link';
 
-export const metadata = { title: 'Installation Guide', description: 'Install and launch PrismSpace with the recommended setup for your development environment.', alternates: { canonical: '/docs/getting-started/installation' } };
+export const metadata = { title: 'Installation Guide', description: 'Install and launch the PrismSpace desktop app on Windows or Linux.', alternates: { canonical: '/docs/getting-started/installation' } };
 
 export default function InstallationPage() {
   return (
@@ -15,18 +15,17 @@ export default function InstallationPage() {
 
       <h1>installation guide</h1>
       <p className="lead">
-        Complete installation instructions for PrismSpace including frontend, backend, 
-        machine learning environment setup, and GPU acceleration support.
+        Install the PrismSpace desktop app on Windows or Linux, then follow the developer setup when you want to work from source.
       </p>
 
       <h2>prerequisites</h2>
       <p>Before starting, ensure you have the following installed:</p>
 
       <ul>
-        <li><strong>Node.js</strong>: 18.0+ & <code>npm</code> or <code>pnpm</code></li>
-        <li><strong>Python</strong>: 3.11+ (3.10+ minimum)</li>
-        <li><strong>Git</strong>: For cloning the repository</li>
-        <li><strong>NVIDIA GPU</strong> (Optional): CUDA 12.6+ for ML acceleration</li>
+        <li><strong>Windows</strong>: Windows 10 or newer with the <code>.exe</code> installer</li>
+        <li><strong>Linux Debian/Ubuntu</strong>: Use the <code>.deb</code> package</li>
+        <li><strong>Linux Fedora/RHEL</strong>: Use the <code>.rpm</code> package</li>
+        <li><strong>Developer setup</strong> (Optional): Git, Node.js 18+, and npm</li>
       </ul>
 
       <div className="docs-callout">
@@ -37,11 +36,24 @@ export default function InstallationPage() {
         </p>
       </div>
 
-      <h2>1. clone the repository</h2>
-      <pre><code>git clone https://github.com/NobinSijo7T/prismspace-web.git
-cd prismspace-web</code></pre>
+      <h2>1. download the desktop app</h2>
+      <p>Choose the package for your operating system from the <a href="https://github.com/Prismaibrowser/prismspace-pc/releases" target="_blank" rel="noreferrer">latest PrismSpace release</a>:</p>
+      <ul>
+        <li><strong>Windows</strong>: <code>PrismSpace-Setup.exe</code></li>
+        <li><strong>Debian/Ubuntu</strong>: <code>prismspace.deb</code></li>
+        <li><strong>Fedora/RHEL</strong>: <code>prismspace.rpm</code></li>
+      </ul>
 
-      <h2>2. frontend installation</h2>
+      <div className="docs-callout">
+        <div className="docs-callout-title">DESKTOP FIRST</div>
+        <p>PrismSpace is now distributed as a native desktop app. You do not need to run the website or a local development server to use the released application.</p>
+      </div>
+
+      <h2>2. run from source (optional)</h2>
+      <pre><code>git clone https://github.com/Prismaibrowser/prismspace-pc.git
+cd prismspace-pc</code></pre>
+
+      <h2>3. frontend installation</h2>
       
       <h3>install node dependencies</h3>
       <pre><code># Using npm (default)
@@ -68,7 +80,7 @@ npm run dev
 
 # Should start on http://localhost:3000</code></pre>
 
-      <h2>3. backend installation</h2>
+      <h2>4. backend installation</h2>
 
       <h3>create python virtual environment</h3>
       <pre><code># Create virtual environment
@@ -96,7 +108,7 @@ python hive_api.py
 # Should start on http://localhost:7433
 # API docs at http://localhost:7433/docs</code></pre>
 
-      <h2>4. machine learning environment (optional)</h2>
+      <h2>5. machine learning environment (optional)</h2>
       <p>
         For ML model training, evaluation, and GPU-accelerated inference, set up the ML subsystem:
       </p>
@@ -119,7 +131,7 @@ python -m pip install -r model/requirements.txt</code></pre>
       <pre><code>CUDA available: True
 Device: NVIDIA GeForce RTX 4090</code></pre>
 
-      <h2>5. dataset preparation (optional)</h2>
+      <h2>6. dataset preparation (optional)</h2>
       <p>
         For training ML models, download and prepare datasets:
       </p>
@@ -145,7 +157,7 @@ python -m model.prepare_supervised_datasets --input-dir model/datasets/training 
         </p>
       </div>
 
-      <h2>6. production build</h2>
+      <h2>7. production build</h2>
       <p>For production deployment, build optimized versions:</p>
 
       <h3>build frontend</h3>
@@ -165,7 +177,7 @@ npm run lint
 # Check build size
 npm run build -- --profile</code></pre>
 
-      <h2>7. docker installation (alternative)</h2>
+      <h2>8. docker installation (alternative)</h2>
       <p>Run PrismSpace in containers (coming soon):</p>
       <pre><code># Build and run with Docker Compose
 docker-compose up -d
